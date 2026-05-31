@@ -1,0 +1,11 @@
+1 out of 1 target(s) converted
+Created solution: D:/Nuvoton/M433_Project/SampleCode/StdDriver/GPIO_OutputInput/KEIL/GPIO_OutputInput.csolution.yml
+With projects:
+- D:/Nuvoton/M433_Project/SampleCode/StdDriver/GPIO_OutputInput/KEIL/GPIO_OutputInput.cproject.yml
+Error: 0 error(s), 2 warning(s):
+Warnings:
+	The target "GPIO_OutputInput" is configured without pack's identifier
+	The target "GPIO_OutputInput" is configured with following user commands which should be run manually:
+            After Build/Rebuild
+                fromelf --bin ".\obj\@L.axf" --output ".\obj\@L.bin"
+                fromelf --text -c ".\obj\@L.axf" --output ".\obj\@L.txt"

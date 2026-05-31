@@ -1,0 +1,85 @@
+project:
+  output:
+    type:
+      - elf
+      - bin
+  executes:
+    - execute: show-size
+      input:
+        - out/ISP_HID/ISP_HID/ISP_HID.axf.map
+      run: findstr Total out/ISP_HID/ISP_HID/ISP_HID.axf.map
+  packs:
+    - pack: Nuvoton::NuMicro_DFP@^1.3.23
+  setups:
+    - setup: Options for ISP_HID
+      processor:
+        fpu: sp
+      add-path:
+        - .
+        - ../../../../Library/CMSIS/Include
+        - ../../../../Library/Device/Nuvoton/M433/Include
+        - ../../../../Library/StdDriver/inc
+      debug: "on"
+      define:
+        - __MICROLIB
+      define-asm:
+        - __MICROLIB
+      misc:
+        - C:
+            - -std=c99
+            - -Oz
+            - -fno-inline
+          C-CPP:
+            - -fno-rtti
+            - -funsigned-char
+            - -fshort-enums
+            - -fshort-wchar
+            - -ffunction-sections
+            - -fmessage-length=0
+            - -Wno-packed
+            - -Wno-missing-variable-declarations
+            - -Wno-missing-prototypes
+            - -Wno-missing-noreturn
+            - -Wno-sign-conversion
+            - -Wno-nonportable-include-path
+            - -Wno-reserved-id-macro
+            - -Wno-unused-macros
+            - -Wno-documentation-unknown-command
+            - -Wno-documentation
+            - -Wno-license-management
+            - -Wno-parentheses-equality
+          CPP:
+            - -xc++
+            - -std=c++11
+            - -fno-exceptions
+          ASM:
+            - -masm=auto
+          Link:
+            - --library_type=microlib
+            - --map
+            - --load_addr_map_info
+            - --info sizes
+            - --info totals
+            - --map --first='startup_M433_user.o(RESET)' --datacompressor=off --info=inline --entry Reset_Handler
+            - --strict
+            - --summary_stderr
+            - --info summarysizes
+  groups:
+    - group: System
+      files:
+        - file: ../../../../Library/Device/Nuvoton/M433/Source/system_M433.c
+    - group: User
+      files:
+        - file: ../descriptors.c
+        - file: ../main.c
+        - file: ../hid_transfer.c
+        - file: ../fmc_user.c
+        - file: ../isp_user.c
+        - file: ../targetdev.c
+        - file: ../startup_M433_user.s
+          misc:
+            - ASM:
+                - -masm=auto
+                - -x
+                - assembler
+        - file: ../usbd_user.c

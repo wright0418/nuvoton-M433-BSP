@@ -1,0 +1,16 @@
+build-idx:
+  generated-by: csolution version 2.13.0
+  csolution: GPIO_OutputInput.csolution.yml
+  cbuild-run: out/GPIO_OutputInput+GPIO_OutputInput.cbuild-run.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: GPIO_OutputInput.cproject.yml
+  cbuilds:
+    - cbuild: out/GPIO_OutputInput/GPIO_OutputInput/GPIO_OutputInput+GPIO_OutputInput.cbuild.yml
+      project: GPIO_OutputInput
+      configuration: +GPIO_OutputInput
+      messages:
+        info:
+          - GPIO_OutputInput.cbuild-pack.yml - file is already up-to-date
+          - GPIO_OutputInput+GPIO_OutputInput.cbuild-run.yml - file is already up-to-date
+          - GPIO_OutputInput+GPIO_OutputInput.cbuild.yml - file is already up-to-date

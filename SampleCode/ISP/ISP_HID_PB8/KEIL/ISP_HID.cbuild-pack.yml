@@ -1,0 +1,5 @@
+cbuild-pack:
+  resolved-packs:
+    - resolved-pack: Nuvoton::NuMicro_DFP@1.3.23
+      selected-by-pack:
+        - Nuvoton::NuMicro_DFP@^1.3.23

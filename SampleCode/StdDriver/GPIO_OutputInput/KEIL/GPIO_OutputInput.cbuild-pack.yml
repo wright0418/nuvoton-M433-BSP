@@ -1,0 +1,3 @@
+cbuild-pack:
+  resolved-packs:
+    - resolved-pack: Nuvoton::NuMicroM4_DFP@1.0.1

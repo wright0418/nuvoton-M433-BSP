@@ -1,0 +1,130 @@
+build:
+  generated-by: csolution version 2.13.0
+  solution: ../../../RL_SPORT.csolution.yml
+  project: ../../../RL_SPORT.cproject.yml
+  context: RL_SPORT+RL_SPORT
+  compiler: AC6
+  device: Nuvoton::M433SE8AE
+  device-pack: Nuvoton::NuMicroM4_DFP@1.0.1
+  processor:
+    fpu: sp
+    core: Cortex-M4
+  packs:
+    - pack: Nuvoton::NuMicroM4_DFP@1.0.1
+      path: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM4_DFP/1.0.1
+  optimize: debug
+  debug: on
+  misc:
+    ASM:
+      - -masm=auto
+    C:
+      - -std=c99
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    CPP:
+      - -xc++
+      - -std=c++11
+      - -fno-exceptions
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    Link:
+      - --library_type=microlib
+      - --map
+      - --load_addr_map_info
+      - --xref
+      - --callgraph
+      - --symbols
+      - --info sizes
+      - --info totals
+      - --info unused
+      - --info veneers
+      - --map --first='startup_M433.o(RESET)' --datacompressor=off --info=inline --entry Reset_Handler
+      - --strict
+      - --summary_stderr
+      - --info summarysizes
+  define:
+    - __MICROLIB
+  define-asm:
+    - __MICROLIB
+  add-path:
+    - ../../../../../../../Library/Device/Nuvoton/M433/Include
+    - ../../../../../../../Library/StdDriver/inc
+    - ../../../../../../../Library/CMSIS/Include
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM4_DFP/1.0.1/Device/M433/Include
+  add-path-asm:
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM4_DFP/1.0.1/Device/M433/Include
+  output-dirs:
+    intdir: ../../../tmp
+    outdir: .
+    rtedir: ../../../RTE
+  output:
+    - type: elf
+      file: RL_SPORT.axf
+    - type: comp-db
+      file: compile_commands.json
+  linker:
+    script: ../../../RTE/Device/M433SE8AE/ac6_linker_script.sct.src
+    regions: ../../../RTE/Device/M433SE8AE/regions_M433SE8AE.h
+  groups:
+    - group: CMSIS
+      files:
+        - file: ../../../../../../../Library/Device/Nuvoton/M433/Source/system_M433.c
+          category: sourceC
+        - file: ../../../../../../../Library/Device/Nuvoton/M433/Source/ARM/startup_M433.s
+          category: sourceAsm
+          misc:
+            ASM:
+              - -masm=auto
+    - group: User
+      files:
+        - file: ../../../../main.c
+          category: sourceC
+    - group: Library
+      files:
+        - file: ../../../../../../../Library/StdDriver/src/retarget.c
+          category: sourceC
+        - file: ../../../../../../../Library/StdDriver/src/gpio.c
+          category: sourceC
+        - file: ../../../../../../../Library/StdDriver/src/clk.c
+          category: sourceC
+        - file: ../../../../../../../Library/StdDriver/src/sys.c
+          category: sourceC
+        - file: ../../../../../../../Library/StdDriver/src/uart.c
+          category: sourceC
+  constructed-files:
+    - file: ../../../RTE/_RL_SPORT/RTE_Components.h
+      category: header
+  licenses:
+    - license: <unknown>
+      packs:
+        - pack: Nuvoton::NuMicroM4_DFP@1.0.1

@@ -1,0 +1,15 @@
+# ninja log v7
+22	229	7971958626279480	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/startup_M433_user.o	bc8fefaece1c8ea5
+6	301	7971958626116513	CMakeFiles/Group_System.dir/D_/Nuvoton/M433_Project/Library/Device/Nuvoton/M433/Source/system_M433.o	39e58bc4d655f61a
+38	302	7971958626448373	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/descriptors.o	32a272ada996775b
+59	315	7971958626649862	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/main.o	c002b63ee1d519c3
+126	360	7971958627329888	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/isp_user.o	1c7e62170448c184
+107	364	7971958627139689	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/fmc_user.o	750c8d292b8e7d3e
+83	365	7971958626896346	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/hid_transfer.o	e4694472e3a8b7c9
+143	373	7971958627490653	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/targetdev.o	66811a275bfd2b7
+158	407	7971958627644332	CMakeFiles/Group_User.dir/D_/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/usbd_user.o	3d13625101cbe5a2
+407	649	7971958631966700	D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/out/ISP_HID/ISP_HID/ISP_HID.axf	fb92fb12b7897881
+407	649	7971958631966700	ac6_linker_script.sct	fb92fb12b7897881
+407	649	7971958631966700	D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/1/ac6_linker_script.sct	fb92fb12b7897881
+47	199	7971958633695839	CMakeFiles/database	c38b2fdd4e220059
+47	199	7971958633695839	D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/1/CMakeFiles/database	c38b2fdd4e220059

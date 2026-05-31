@@ -1,0 +1,16 @@
+build-idx:
+  generated-by: csolution version 2.13.0
+  csolution: RL_SPORT.csolution.yml
+  cbuild-run: out/RL_SPORT+RL_SPORT.cbuild-run.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: RL_SPORT.cproject.yml
+  cbuilds:
+    - cbuild: out/RL_SPORT/RL_SPORT/RL_SPORT+RL_SPORT.cbuild.yml
+      project: RL_SPORT
+      configuration: +RL_SPORT
+      messages:
+        info:
+          - RL_SPORT.cbuild-pack.yml - file is already up-to-date
+          - RL_SPORT+RL_SPORT.cbuild-run.yml - file is already up-to-date
+          - RL_SPORT+RL_SPORT.cbuild.yml - file is already up-to-date

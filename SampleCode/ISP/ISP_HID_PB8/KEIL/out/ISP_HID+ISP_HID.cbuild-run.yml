@@ -1,0 +1,45 @@
+cbuild-run:
+  generated-by: csolution version 2.13.0
+  solution: ../ISP_HID.csolution.yml
+  target-type: ISP_HID
+  target-set: <default>
+  compiler: AC6
+  device: Nuvoton::M433SE8AE
+  device-pack: Nuvoton::NuMicro_DFP@1.3.23
+  output:
+    - file: ISP_HID/ISP_HID/ISP_HID.axf
+      info: generate by ISP_HID+ISP_HID
+      type: elf
+      load: image+symbols
+    - file: ISP_HID/ISP_HID/ISP_HID.bin
+      info: generate by ISP_HID+ISP_HID
+      type: bin
+      load: none
+  system-resources:
+    memory:
+      - name: IROM1
+        access: rx
+        start: 0x00000000
+        size: 0x00020000
+        from-pack: Nuvoton::NuMicro_DFP@1.3.23
+      - name: IRAM1
+        access: rwx
+        start: 0x20000000
+        size: 0x00010000
+        from-pack: Nuvoton::NuMicro_DFP@1.3.23
+  system-descriptions:
+    - file: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicro_DFP/1.3.23/SVD/Nuvoton/M433.svd
+      type: svd
+  debugger:
+    name: Nu-Link@pyOCD
+    protocol: swd
+    clock: 10000000
+    gdbserver:
+      - port: 3333
+    port: 3333
+  programming:
+    - algorithm: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicro_DFP/1.3.23/Flash/M433_AP_128.FLM
+      start: 0x00000000
+      size: 0x00020000
+      ram-start: 0x20000000
+      ram-size: 0x00008000

@@ -1,0 +1,21 @@
+build-idx:
+  generated-by: csolution version 2.13.0
+  csolution: ISP_HID.csolution.yml
+  cbuild-run: out/ISP_HID+ISP_HID.cbuild-run.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: ISP_HID.cproject.yml
+  cbuilds:
+    - cbuild: out/ISP_HID/ISP_HID/ISP_HID+ISP_HID.cbuild.yml
+      project: ISP_HID
+      configuration: +ISP_HID
+      messages:
+        info:
+          - ISP_HID.cbuild-pack.yml - file is already up-to-date
+          - ISP_HID+ISP_HID.cbuild-run.yml - file is already up-to-date
+          - ISP_HID+ISP_HID.cbuild.yml - file is already up-to-date
+  executes:
+    - execute: ISP_HID+ISP_HID-show-size
+      run: findstr Total out/ISP_HID/ISP_HID/ISP_HID.axf.map
+      input:
+        - out/ISP_HID/ISP_HID/ISP_HID.axf.map

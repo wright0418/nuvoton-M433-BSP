@@ -1,0 +1,131 @@
+build:
+  generated-by: csolution version 2.13.0
+  solution: ../../../ISP_HID.csolution.yml
+  project: ../../../ISP_HID.cproject.yml
+  context: ISP_HID+ISP_HID
+  compiler: AC6
+  device: Nuvoton::M433SE8AE
+  device-pack: Nuvoton::NuMicro_DFP@1.3.23
+  processor:
+    fpu: sp
+    core: Cortex-M4
+  packs:
+    - pack: Nuvoton::NuMicro_DFP@1.3.23
+      path: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicro_DFP/1.3.23
+  optimize: debug
+  debug: on
+  misc:
+    ASM:
+      - -masm=auto
+    C:
+      - -std=c99
+      - -Oz
+      - -fno-inline
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -fmessage-length=0
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    CPP:
+      - -xc++
+      - -std=c++11
+      - -fno-exceptions
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -fmessage-length=0
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    Link:
+      - --library_type=microlib
+      - --map
+      - --load_addr_map_info
+      - --info sizes
+      - --info totals
+      - --map --first='startup_M433_user.o(RESET)' --datacompressor=off --info=inline --entry Reset_Handler
+      - --strict
+      - --summary_stderr
+      - --info summarysizes
+  define:
+    - __MICROLIB
+  define-asm:
+    - __MICROLIB
+  add-path:
+    - ../../..
+    - ../../../../../../../Library/CMSIS/Include
+    - ../../../../../../../Library/Device/Nuvoton/M433/Include
+    - ../../../../../../../Library/StdDriver/inc
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicro_DFP/1.3.23/Device/M433/Include
+  add-path-asm:
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicro_DFP/1.3.23/Device/M433/Include
+  output-dirs:
+    intdir: ../../../tmp
+    outdir: .
+    rtedir: ../../../RTE
+  output:
+    - type: bin
+      file: ISP_HID.bin
+    - type: elf
+      file: ISP_HID.axf
+    - type: comp-db
+      file: compile_commands.json
+  linker:
+    script: ../../../RTE/Device/M433SE8AE/ac6_linker_script.sct.src
+    regions: ../../../RTE/Device/M433SE8AE/regions_M433SE8AE.h
+  groups:
+    - group: System
+      files:
+        - file: ../../../../../../../Library/Device/Nuvoton/M433/Source/system_M433.c
+          category: sourceC
+    - group: User
+      files:
+        - file: ../../../../descriptors.c
+          category: sourceC
+        - file: ../../../../main.c
+          category: sourceC
+        - file: ../../../../hid_transfer.c
+          category: sourceC
+        - file: ../../../../fmc_user.c
+          category: sourceC
+        - file: ../../../../isp_user.c
+          category: sourceC
+        - file: ../../../../targetdev.c
+          category: sourceC
+        - file: ../../../../startup_M433_user.s
+          category: sourceAsm
+          misc:
+            ASM:
+              - -masm=auto
+              - -x
+              - assembler
+        - file: ../../../../usbd_user.c
+          category: sourceC
+  licenses:
+    - license: <unknown>
+      packs:
+        - pack: Nuvoton::NuMicro_DFP@1.3.23

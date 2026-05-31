@@ -1,0 +1,37 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/CMakeFiles/ISP_HID+ISP_HID-build"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/CMakeFiles/ISP_HID+ISP_HID-build.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-build.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-configure.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-patch.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-update.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-download.rule"
+		},
+		{
+			"file" : "D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-mkdir.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ISP_HID+ISP_HID"
+		],
+		"name" : "ISP_HID+ISP_HID-build"
+	}
+}

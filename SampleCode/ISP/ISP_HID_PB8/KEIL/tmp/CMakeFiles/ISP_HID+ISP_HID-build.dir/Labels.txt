@@ -1,0 +1,11 @@
+# Target labels
+ ISP_HID+ISP_HID
+# Source files and their labels
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/CMakeFiles/ISP_HID+ISP_HID-build
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/CMakeFiles/ISP_HID+ISP_HID-build.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-build.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-configure.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-patch.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-update.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-download.rule
+D:/Nuvoton/M433_Project/SampleCode/ISP/ISP_HID_PB8/KEIL/tmp/ISP_HID+ISP_HID/src/ISP_HID+ISP_HID-stamp/ISP_HID+ISP_HID-mkdir.rule
