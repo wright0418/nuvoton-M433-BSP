@@ -97,6 +97,8 @@ void SystemInit (void)
     /* Configure power down bias, must set 1 before entering power down mode.
        So set it at the very beginning */
     CLK->LDOCTL |= CLK_LDOCTL_PDBIASEN_Msk;
+    /* Set RTC clock source to LIRC to avoid CPU stall when LXT is not present */
+    CLK->CLKSEL3 = (CLK->CLKSEL3 & ~CLK_CLKSEL3_RTCSEL_Msk) | CLK_CLKSEL3_RTCSEL_LIRC;
     /* Hand over the control of PF.4~11 I/O function from RTC module to GPIO module */
     CLK->APBCLK0 |= CLK_APBCLK0_RTCCKEN_Msk;
     RTC->GPIOCTL0 &= ~(RTC_GPIOCTL0_CTLSEL0_Msk | RTC_GPIOCTL0_CTLSEL1_Msk |
